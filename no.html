@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oh No... 💔</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #636fa4, #e8cbc0);
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      color: white;
+      text-align: center;
+      font-family: 'Poppins', sans-serif;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    p {
+      font-size: 1.3em;
+      color: #f1f1f1;
+      max-width: 400px;
+    }
+
+    .broken-heart {
+      font-size: 4em;
+      animation: shake 1s infinite;
+      margin-top: 20px;
+    }
+
+    @keyframes shake {
+      0% { transform: rotate(0deg); }
+      25% { transform: rotate(-10deg); }
+      50% { transform: rotate(10deg); }
+      75% { transform: rotate(-10deg); }
+      100% { transform: rotate(0deg); }
+    }
+  </style>
+</head>
+<body>
+  <h1>Oh shit!!! only way to press yes</h1>
+  <div class="buttons">
+    <button onclick="window.location.href='yes.html'">Yes 💖</button>
+  </div>
+  <p>Looks like my heart broke a little... but it still beats for you 😢</p>
+  <div class="broken-heart">💔</div>
+</body>
+</html>
